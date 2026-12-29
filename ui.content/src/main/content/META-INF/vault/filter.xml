@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/govGeneric" mode="merge"/>
+    <filter root="/content/govGeneric" mode="merge"/>
+    <filter root="/content/dam/govGeneric" mode="merge">
+        <exclude pattern="/content/dam/govGeneric(/.*)?"/>
+        <include pattern="/content/dam/govGeneric/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/govGeneric/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/govGeneric" mode="merge"/>
+    <filter root="/content/dam/formsanddocuments-themes/govGeneric" mode="merge"/>
+    <filter root="/content/dam/formsanddocuments-fdm/govGeneric" mode="merge"/>
+    <filter root="/content/dam/govGeneric/sample_logo.png" mode="merge"/>
+    <filter root="/content/dam/govGeneric/sample_terms.png" mode="merge"/>
+    <filter root="/content/dam/govGeneric/wknd_logo.png" mode="merge"/>
+</workspaceFilter>
